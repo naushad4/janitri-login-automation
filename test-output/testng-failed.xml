@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [JanitriAutomationSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Login Page Tests(failed)">
+    <classes>
+      <class name="com.janitri.tests.LoginTest">
+        <methods>
+          <include name="testLoginButtonDisabledWhenFieldsAreEmpty"/>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="testPageElementsPresence"/>
+          <include name="testInvalidLoginShowErrorMsg"/>
+          <include name="testPasswordMaskingToggleButton"/>
+        </methods>
+      </class> <!-- com.janitri.tests.LoginTest -->
+    </classes>
+  </test> <!-- Login Page Tests(failed) -->
+</suite> <!-- Failed suite [JanitriAutomationSuite] -->
